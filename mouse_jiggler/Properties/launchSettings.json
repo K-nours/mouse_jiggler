@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "mouse_jiggler": {
+      "commandName": "Project",
+      "commandLineArgs": "-s"
+    }
+  }
+}
